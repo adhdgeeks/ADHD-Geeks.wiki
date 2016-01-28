@@ -15,3 +15,4 @@ Ramblings:
 
 - link:wiki/why-i-want-make-this-group[Why am I so stubborn about making this group?]
 
+- link:wiki/sources-to-read-and-explain[Some interesting stuff to read, discuss and expand in a positive and scientific way]
