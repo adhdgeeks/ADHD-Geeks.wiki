@@ -16,3 +16,19 @@ Ramblings:
 - link:wiki/why-i-want-make-this-group[Why am I so stubborn about making this group?]
 
 - link:wiki/sources-to-read-and-explain[Some interesting stuff to read, discuss and expand in a positive and scientific way]
+
+## Alternative pedagogical/didactical approachs/concepts for ADHD people and specially adults
+(To be written)
+
+- links:wiki/inductive-chain-learning[Inductive Chain Learning]: 
+* An advanced example is [https://en.wikipedia.org/wiki/Project_Euler](http://projecteuler.net/, named after Leonhard Euler and created by Colin Hughes (nicknamed euler too).
+** It's a website dedicated to a series of over 500 computational problems with a progressive difficulty and intended to be solved by using computer programming. 
+** It attracts adults and students interested in mathematics and computer programming and gained notability worldwide, with over 500,000 users around the world that solved at least one problem.
+
+- links:wiki/constructivism[Seymour Papert's Constructivism: He based his pedagogy on classic ideas (I'll try to expand this later). It seeems he did invent the logo programming language to teach computer programming to children.
+
+- link:wiki/ForrestMims[Forrest Mims] is mentioned very positively. I reckon their notebooks are quite artsy and the handwritten esthetic makes it interesting. I don't know enough his works, but I would like to know the opinion of others.
+
+- link:wiki/ArtOfElectronics[Art of Electronics (recently 3rd edition)] and authors: The book seem interesting, but too big! 
+* When will they make the movie? ;)
+* I'm sincerely interested in reading an old 2nd edition I have, but I'm doing nothing about my studies and looking at too much stuff.
