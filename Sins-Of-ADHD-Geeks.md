@@ -37,12 +37,11 @@ _NOTE: This is just a temporary place to put here. Not sure how to write and org
 
 , along with a nice friend. I'll never forget their support towards me, I feel guilty for not reacting correctly and my isolation made me to abandon most friendships.
 
-      * I was diagnosed as an adultwith ADHD with severe comorbid disorders such as anxiety dysthymia with depressive phases, low self-steem, bad psychomotor skills and tons of other stuff.
-* I have been improving and getting worse, over and over. I'm tired of not surpassing this progressively, it seems I end to see the ground again and again.
+      * I was diagnosed as an adult with ADHD with severe co-morbid disorders such as anxiety dysthymia with depressive phases, low self-stem, bad psycho-motor skills and tons of other stuff.
+* I have been improving a bit and getting worse by large periods of time, over and over. I'm tired of not surpassing this progressively, it seems I end to see the ground again and again.
 
- (maybe there are better ones, but there's lots of worse ones with not so much tests and interviews to relatives like mine) (but I'm failing at managing and motivating the people, it's like a circular issue that makes everything to wrong.
+About my diagnostic: Maybe there are better ones, I would like to get a better one and receive therapy before my brain gets rotten! Unfortunately, I know there's lots of Adult ADHDs with worse disgnostics with incredible lack of scientifical approach (a big group of tests to check different skills, interviews long with relatives and ourselves about how are we and how evolved etc. and observe our behavior in different situations
 
- [Geeks with ADHD](https://github.com/adhdgeeks/ADHD-Geeks]. 
 
 ## A somewhat organized but incomplete description about myself.
 
@@ -62,4 +61,4 @@ _NOTE: This is just a temporary place to put here. Not sure how to write and org
 * I even get obsesed with geeking my crap in a totally absurd and non-focusing way. It makes no sense and I feel stupid later: 
   * Writing about it for myself or asking a lot on forums or issue trackers, like now!
   * Making lists about what to do, goals or to have to make certain projects that I never achieve.
-  * Collecting information obsessively that I often not order it properly.
+  * Collecting information obsessively that I often not order it properly and forget I had it, sometimes having tons of repeated terabytes (and there's no IA able to fix that, but I would feel horrible if losing that info I'm interested at).
