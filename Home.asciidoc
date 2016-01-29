@@ -3,6 +3,19 @@
 
 Under construction
 
+I want to make something useful, I like others say me what I do wrong. But I in my mind I believe this can work if managed properly, there's big projects based on Git and wikis that have lots of content. There's 
+
+https://www.kidscodecs.com/github-tutorials/
+https://education.github.com/stories
+https://github.com/open-source-society/computer-science
+https://github.com/pepaslabs/Electronics/wiki/(Transistor-based)-Capacitor-Multiplier-(Circuit-Pattern)   https://github.com/wileycousins-edu/intro_to_circuits https://gist.github.com/revmischa/746263  http://programamos.es/
+
+I but I'm failing at managing and motivating the people, because I need to moptivate myself in TOO MANY THINGS. It's like a circular issue that makes me everything to go wrong. I want to improve myself and help others to improve, because surpassing this "personal stupidity" can be an useful experience I would use to help others.
+
+
+
+I want this to be some kind of self-organized support and study group, but I'm not sure how to make it happen and I need to improve myself in order to achieve it and motivate others.
+
 Ramblings:
  
 - link:wiki/we-are-freaks-but-we-think-different-too[We are freaks, deal with it but improve on it: Our different way of thinking can be innovative and powerful if used properly]
